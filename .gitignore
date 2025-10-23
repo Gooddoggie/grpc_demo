@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# macOS files
+.DS_Store
+
+# Editor configs
+.vscode/
+.idea/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Local data / secrets
+fernet.key
+history.json
+
+# Generated gRPC files (can be re-created from encryptor.proto)
+encryptor_pb2.py
+encryptor_pb2_grpc.py

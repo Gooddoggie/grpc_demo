@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package encryptor;
+
+service Encryptor {
+  rpc EncryptTitle (EncryptRequest) returns (EncryptReply) {}
+  rpc DecryptTitle (EncryptRequest) returns (EncryptReply) {}
+}
+
+message EncryptRequest {
+  string title = 1;
+}
+
+message EncryptReply {
+  string encrypted = 1;
+}
